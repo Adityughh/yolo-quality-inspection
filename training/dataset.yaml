@@ -1,0 +1,15 @@
+# YOLOv8 Dataset Configuration for Manufacturing Defect Detection
+path: ../data          # Dataset root directory
+train: images/train    # Train images (relative to 'path')
+val: images/val        # Val images (relative to 'path')
+
+# Number of classes
+nc: 5
+
+# Class names
+names:
+  0: scratch
+  1: dent
+  2: crack
+  3: discoloration
+  4: missing_component
